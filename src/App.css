@@ -1,0 +1,40 @@
+body {
+  background-color: lightblue;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+  text-align: center;
+}
+
+.tab {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.tablinks {
+  background-color: #f1f1f1;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  font-size: 16px;
+  margin: 0 5px;
+  border-radius: 4px 4px 0 0;
+  transition: background-color 0.3s;
+}
+
+.tablinks:hover {
+  background-color: #ddd;
+}
+
+.tablinks.active {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.tabcontent {
+  display: block;
+  padding: 20px;
+  border-radius: 4px;
+}
